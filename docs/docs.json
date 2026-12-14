@@ -41,6 +41,7 @@
       {
         "group": "Welcome",
         "pages": [
+          "guides/testing-your-x402-resource",
           "introduction",
           "faq"
         ]
